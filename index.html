@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snakes and Ladders</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="title">
+        🐍 SNAKES & LADDERS 🪜
+    </div>
+
+    <div class="container">
+
+        <div class="board-wrapper">
+            <div id="board"></div>
+            <svg id="overlay" viewBox="0 0 800 800"></svg>
+        </div>
+
+        <div class="panel">
+
+            <div class="left-column">
+
+                <div class="card">
+                    <h2>PLAYERS</h2>
+
+                    <div class="player-box blue">
+                        👤 You
+                        <span id="p1-pos">1</span>
+                    </div>
+
+                    <div class="player-box red">
+                        🤖 AI
+                        <span id="p2-pos">1</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>CURRENT TURN</h2>
+
+                    <div id="turnDisplay" class="turn-box">
+                        You
+                    </div>
+
+                    <div id="dice" class="dice">
+                        🎲
+                    </div>
+
+                    <button id="rollDice">ROLL DICE</button>
+
+                    <p class="rule">
+                        Roll a 6 to get another turn!
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="right-column">
+
+                <div class="card">
+                    <h2>GAME LOG</h2>
+                    <div id="gameLog" class="log"></div>
+                </div>
+
+                <button id="restartBtn" class="restart">
+                    🔁 RESTART
+                </button>
+
+                <button id="resetBtn" class="reset">
+                    🧹 RESET
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

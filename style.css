@@ -1,0 +1,179 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1f1740;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  padding: 18px;
+  color: #7CFF6B;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.board-wrapper {
+  position: relative;
+  width: 800px;
+  height: 800px;
+  flex-shrink: 0;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(10, 80px);
+  grid-template-rows: repeat(10, 80px);
+  width: 800px;
+  height: 800px;
+  border: 4px solid #222;
+  background: #fffbea;
+  box-sizing: border-box;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #bbb;
+  position: relative;
+  font-weight: bold;
+  font-size: 24px;
+  color: #111;
+  background: #fffbea;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.cell.alt {
+  background: #e8f5df;
+}
+
+.player {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+  border: 3px solid white;
+}
+
+.player1 {
+  background: #006cff;
+  left: 16px;
+  bottom: 8px;
+}
+
+.player2 {
+  background: red;
+  right: 16px;
+  bottom: 8px;
+}
+
+#overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 800px;
+  height: 800px;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: 320px 320px;
+  gap: 20px;
+  align-items: start;
+}
+
+.card {
+  background: #101530;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 2px solid #333;
+}
+
+.card h2 {
+  text-align: center;
+}
+
+.player-box {
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 12px;
+  font-size: 22px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.blue {
+  border: 2px solid #2f7bff;
+}
+
+.red {
+  border: 2px solid #ff4747;
+}
+
+.turn-box {
+  background: #165dff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dice {
+  font-size: 70px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#rollDice {
+  background: #17c93b;
+  color: white;
+}
+
+.restart {
+  background: orange;
+  color: white;
+}
+
+.reset {
+  background: purple;
+  color: white;
+}
+
+.rule {
+  text-align: center;
+  color: #7cff6b;
+}
+
+.log {
+  height: 180px;
+  overflow-y: auto;
+  font-size: 18px;
+}
